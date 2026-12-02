@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice ChatGPT · demonstração · thaynabdstec</title>
+<meta name="description" content="Converse por voz: fale, veja a transcrição e ouça a resposta. Demonstração que usa o reconhecimento de voz e a síntese de voz do próprio navegador.">
+<link rel="icon" href="icone.webp">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header class="topo"><nav class="nav" aria-label="Menu"><a class="marca" href="https://thaynabdstec.com/"><img src="icone.webp" alt="" width="36" height="36">thaynabdstec</a><a href="https://thaynabdstec.com/#projetos">Projetos</a></nav></header>
+<main id="conteudo" class="demo">
+  <section class="heroi"><div>
+    <p class="papel"><span aria-hidden="true">🎙️</span> Voice ChatGPT — conversa por voz</p>
+    <p class="chamada">Python · reconhecimento e síntese de voz · versão web desta demonstração</p>
+    <p class="intro">Clique no microfone e fale em português. A demonstração transcreve sua fala, responde e lê a resposta em voz alta. Ela usa o reconhecimento e a voz do próprio navegador, sem API paga. Funciona melhor no Chrome e no Edge; o navegador pede permissão para o microfone.</p>
+  </div></section>
+
+  <section aria-labelledby="t-conv">
+    <h2 id="t-conv"><span aria-hidden="true">💬</span> Conversa</h2>
+    <div class="demo-form acoes">
+      <button id="microfone" class="botao" type="button">🎤 Falar</button>
+      <button id="parar" class="botao secundario" type="button">Parar a voz</button>
+      <button id="limpar" class="botao secundario" type="button">Limpar</button>
+    </div>
+    <p id="estado" class="demo-msg" role="status"></p>
+    <ol id="historico" class="conversa" aria-live="polite"></ol>
+    <form id="form-texto" class="demo-form" novalidate>
+      <label>Ou escreva <input name="texto" maxlength="300" placeholder="Qual é a capital de Pernambuco?"></label>
+      <button class="botao" type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+<footer class="rodape"><p>© 2026 Thayná Batista da Silva · <a href="https://thaynabdstec.com/">Voltar ao portfólio</a></p></footer>
+<script src="app.js" defer></script>
+</body>
+</html>
